@@ -2358,11 +2358,11 @@ func versionHandler(cmd *cobra.Command, _ []string) {
 	}
 
 	if serverVersion != "" {
-		fmt.Printf("ollama version is %s\n", serverVersion)
+		fmt.Printf("Embryo Model Server (based on Ollama) version %s\n", serverVersion)
 	}
 
 	if serverVersion != version.Version {
-		fmt.Printf("Warning: client version is %s\n", version.Version)
+		fmt.Printf("Warning: Embryo Model Server client version is %s\n", version.Version)
 	}
 }
 
